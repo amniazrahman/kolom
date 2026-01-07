@@ -1,69 +1,139 @@
-/* Smooth scroll for anchor links */
+/* ===============================
+   GLOBAL STYLES
+================================ */
+
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
-/* Global font family */
 body {
-    font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #1a1a1a;
+  background-color: #ffffff;
 }
 
-/* Image hover zoom effect */
+/* ===============================
+   IMAGE EFFECTS
+================================ */
+
 .image-zoom {
-    transition: transform 0.5s ease;
+  transition: transform 0.5s ease;
 }
+
 .image-zoom:hover {
-    transform: scale(1.05);
+  transform: scale(1.05);
 }
 
-/* Text shadow for hero and overlays */
+/* ===============================
+   TEXT HELPERS
+================================ */
+
 .text-shadow {
-    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
 }
 
-/* Footer Basic Styles */
+/* ===============================
+   FOOTER STYLES (FIXED & ALIGNED)
+================================ */
+
 .site-footer {
   background: #111;
   color: #eee;
-  padding: 30px 0;
-  font-family: Arial, sans-serif;
+  padding: 40px 0 25px;
 }
+
+/* Footer container */
 .footer-container {
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
+  align-items: flex-start;     /* 🔥 vertical alignment fix */
   flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
 }
+
+/* Footer sections */
 .footer-section {
-  margin: 10px;
-  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  margin: 10px 0;
+  min-width: 220px;
 }
-.footer-logo {
-  font-size: 24px;
-  font-weight: bold;
-  color: #fff;
-}
+
+/* REMOVE default heading top margins (🔥 MAIN FIX) */
+.footer-section h2,
 .footer-section h3 {
+  margin-top: 0;
+}
+
+/* Logo */
+.footer-logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
   margin-bottom: 10px;
-  color: #fff;
 }
-.footer-section a {
-  color: #ccc;
-  text-decoration: none;
+
+/* Section titles */
+.footer-section h3 {
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #ffffff;
 }
-.footer-section a:hover {
-  color: #fff;
+
+/* Footer text */
+.footer-section p {
+  margin: 0;
+  line-height: 1.6;
+  color: #cccccc;
+  max-width: 260px;
 }
+
+/* Links */
 .footer-section ul {
   list-style: none;
   padding: 0;
+  margin: 0;
 }
+
 .footer-section ul li {
   margin-bottom: 8px;
 }
+
+.footer-section a {
+  color: #cccccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+  color: #ffffff;
+}
+
+/* Footer bottom */
 .footer-bottom {
   text-align: center;
-  margin-top: 20px;
-  border-top: 1px solid #444;
-  padding-top: 10px;
+  margin-top: 25px;
+  border-top: 1px solid #333;
+  padding-top: 12px;
   font-size: 14px;
+  color: #aaaaaa;
+}
+
+/* ===============================
+   RESPONSIVE FOOTER
+================================ */
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-section {
+    margin-bottom: 25px;
+  }
 }
