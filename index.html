@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KOLOM - Thoughts. Stories. Perspectives.</title>
+    <meta name="description" content="Where Young Minds Tell the Stories That Matter.
+
+.">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Tailwind Config: Custom fonts, colors, animations
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { 'poppins': ['Poppins', 'sans-serif'] },
+                    colors: {
+                        'kolom-gray': '#f8f9fa',
+                        'kolom-dark': '#1a1a1a',
+                        'kolom-accent': '#4a90e2',
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out',
+                        'fade-in-up': 'fadeInUp 0.8s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+                        fadeInUp: { '0%': { opacity: '0', transform: 'translateY(20px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins text-gray-800 bg-white">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold tracking-tight text-kolom-dark">KOLOM</h1>
+            <nav>
+                <ul class="flex space-x-6 text-sm md:text-base">
+                    <li><a href="#home" class="nav-link px-3 py-2 rounded-md hover:bg-kolom-gray transition-colors">Home</a></li>
+                    <li><a href="#columns" class="nav-link px-3 py-2 rounded-md hover:bg-kolom-gray transition-colors">Columns</a></li>
+                    <li><a href="#photo-stories" class="nav-link px-3 py-2 rounded-md hover:bg-kolom-gray transition-colors">Photo Stories</a></li>
+                    <li><a href="#about" class="nav-link px-3 py-2 rounded-md hover:bg-kolom-gray transition-colors">About</a></li>
+                    <li><a href="#contact" class="nav-link px-3 py-2 rounded-md hover:bg-kolom-gray transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-kolom-gray py-20 md:py-32 text-center">
+        <h2 class="text-4xl md:text-6xl font-light mb-6 animate-fade-in">Thoughts. Stories. Perspectives.</h2>
+        <p class="text-lg md:text-xl text-gray-600 mb-8 animate-fade-in-up">Where Young Minds Tell the Stories That Matter</p>
+        <a href="#columns" class="bg-kolom-dark text-white px-8 py-3 rounded-full font-medium hover:bg-black transition-colors animate-fade-in-up inline-block">Add Your Writing</a>
+    </section>
+
+    <!-- Columns Section -->
+    <section id="columns" class="py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Featured Columns</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Insightful essays and personal perspectives from our contributors</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Column 1 -->
+                <article class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://picsum.photos/600/400?random=1" alt="Urban landscape at dusk" class="w-full h-64 object-cover image-zoom" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Columns</h3>
+                        <p class="text-gray-600 mb-4">Exploring the rhythm of urban life and finding moments of stillness in the constant motion of the metropolis.</p>
+                        <div class="flex justify-between items-center text-sm text-gray-500">
+                            <span class="font-medium">Sarah Chen</span>
+                            <span>March 15, 2024</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Column 2 -->
+                <article class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://picsum.photos/600/400?random=2" alt="Person writing in a notebook" class="w-full h-64 object-cover image-zoom" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Travel & Adventure</h3>
+                        <p class="text-gray-600 mb-4">Rediscovering the joy and depth of handwritten thoughts in a fast-paced world.</p>
+                        <div class="flex justify-between items-center text-sm text-gray-500">
+                            <span class="font-medium">James Wilson</span>
+                            <span>March 12, 2024</span>
+                        </div>
+                    </div>
+                </article>
+
+<!-- Column 3 -->
+                <article class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://picsum.photos/600/400?random=2" alt="Person writing in a notebook" class="w-full h-64 object-cover image-zoom" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Culture & Society</h3>
+                        <p class="text-gray-600 mb-4">Rediscovering the joy and depth of handwritten thoughts in a fast-paced world.</p>
+                        <div class="flex justify-between items-center text-sm text-gray-500">
+                            <span class="font-medium">James Wilson</span>
+                            <span>March 12, 2024</span>
+                        </div>
+                    </div>
+                </article>
+
+<!-- Column 4 -->
+                <article class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://picsum.photos/600/400?random=2" alt="Person writing in a notebook" class="w-full h-64 object-cover image-zoom" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Arts & Literature</h3>
+                        <p class="text-gray-600 mb-4">Rediscovering the joy and depth of handwritten thoughts in a fast-paced world.</p>
+                        <div class="flex justify-between items-center text-sm text-gray-500">
+                            <span class="font-medium">James Wilson</span>
+                            <span>March 12, 2024</span>
+                        </div>
+                    </div>
+                </article>
+
+<!-- Column 5 -->
+                <article class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://picsum.photos/600/400?random=2" alt="Person writing in a notebook" class="w-full h-64 object-cover image-zoom" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Education & Career</h3>
+                        <p class="text-gray-600 mb-4">Rediscovering the joy and depth of handwritten thoughts in a fast-paced world.</p>
+                        <div class="flex justify-between items-center text-sm text-gray-500">
+                            <span class="font-medium">James Wilson</span>
+                            <span>March 12, 2024</span>
+                        </div>
+                    </div>
+                </article>
+
+<!-- Column 6 -->
+                <article class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://picsum.photos/600/400?random=2" alt="Person writing in a notebook" class="w-full h-64 object-cover image-zoom" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Technology & Innovation</h3>
+                        <p class="text-gray-600 mb-4">Rediscovering the joy and depth of handwritten thoughts in a fast-paced world.</p>
+                        <div class="flex justify-between items-center text-sm text-gray-500">
+                            <span class="font-medium">James Wilson</span>
+                            <span>March 12, 2024</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Stories, About, Contact, Footer... -->
+    <!-- For brevity, remaining sections are the same as your full HTML -->
+
+    <script src="script.js"></script>
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <!-- About / Logo -->
+    <div class="footer-section about">
+      <h2 class="footer-logo">KOLOM</h2>
+      <p>Where Young Minds Tell the Stories That Matter.
+
+.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-section links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="/about">About Us</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+        <li><a href="/privacy-policy">Privacy Policy</a></li>
+        <li><a href="/terms">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-section contact">
+      <h3>Contact</h3>
+      <p>Phone: +880-02-8432181</p>
+      <p>Email: <a href="mailto:news@banglanews24.com">news@kolom.com</a></p>
+      <p>Dhaka, Bangladesh</p>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>© 2026 kolom.com — All Rights Reserved</p>
+  </div>
+</footer>
+
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("gZZfnW74EYfFMCyXF"); // ✅ YOUR PUBLIC KEY
+  })();
+</script>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
